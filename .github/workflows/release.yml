@@ -1,11 +1,7 @@
 name: Release
 
 on:
-  # 定时发布；手动触发用于补跑失败的定时任务。
-  schedule:
-    - cron: "17 6 * * *"
-      timezone: "Asia/Shanghai"
-
+  # Fork 中不启用定时发布，避免自动构建；保留手动触发。
   workflow_dispatch:
 
   workflow_call:
