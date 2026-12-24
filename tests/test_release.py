@@ -134,8 +134,8 @@ class ReleaseTests(BuildTestCase):
             {
                 "versionCode": 201422,
                 "version": "v2",
-                "zipUrl": "https://github.com/0x1e93d/WeType_Monet/releases/download/v2/Wetype_Monet_3.5.2.55201.1422_v2.zip",
-                "changelog": "https://raw.githubusercontent.com/0x1e93d/WeType_Monet/main/CHANGELOG.md",
+                "zipUrl": f"https://github.com/{release.REPOSITORY_SLUG}/releases/download/v2/Wetype_Monet_3.5.2.55201.1422_v2.zip",
+                "changelog": f"https://raw.githubusercontent.com/{release.REPOSITORY_SLUG}/main/CHANGELOG.md",
             },
         )
 
